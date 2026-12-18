@@ -1,0 +1,178 @@
+{
+ "games": 2000,
+ "policy": "greedy",
+ "championRate": 0.444,
+ "avgWins": 7.359,
+ "battles": [
+  {
+   "n": 1,
+   "fought": 2000,
+   "winRate": 0.95,
+   "avgSeconds": 16.89
+  },
+  {
+   "n": 2,
+   "fought": 2000,
+   "winRate": 0.943,
+   "avgSeconds": 13.675
+  },
+  {
+   "n": 3,
+   "fought": 2000,
+   "winRate": 0.883,
+   "avgSeconds": 14.785
+  },
+  {
+   "n": 4,
+   "fought": 1997,
+   "winRate": 0.851,
+   "avgSeconds": 13.469
+  },
+  {
+   "n": 5,
+   "fought": 1989,
+   "winRate": 0.783,
+   "avgSeconds": 14.099
+  },
+  {
+   "n": 6,
+   "fought": 1959,
+   "winRate": 0.718,
+   "avgSeconds": 14.454
+  },
+  {
+   "n": 7,
+   "fought": 1888,
+   "winRate": 0.76,
+   "avgSeconds": 13.907
+  },
+  {
+   "n": 8,
+   "fought": 1788,
+   "winRate": 0.646,
+   "avgSeconds": 12.982
+  },
+  {
+   "n": 9,
+   "fought": 1620,
+   "winRate": 0.634,
+   "avgSeconds": 13.239
+  },
+  {
+   "n": 10,
+   "fought": 2017,
+   "winRate": 0.44,
+   "avgSeconds": 13.226
+  }
+ ],
+ "units": [
+  {
+   "id": "squire",
+   "cost": 1,
+   "fielded": 9974,
+   "winRate": 0.801
+  },
+  {
+   "id": "herbalist",
+   "cost": 1,
+   "fielded": 10080,
+   "winRate": 0.778
+  },
+  {
+   "id": "warden",
+   "cost": 4,
+   "fielded": 1562,
+   "winRate": 0.778
+  },
+  {
+   "id": "dancer",
+   "cost": 3,
+   "fielded": 3364,
+   "winRate": 0.764
+  },
+  {
+   "id": "apprentice",
+   "cost": 1,
+   "fielded": 10167,
+   "winRate": 0.757
+  },
+  {
+   "id": "wolf",
+   "cost": 4,
+   "fielded": 1819,
+   "winRate": 0.756
+  },
+  {
+   "id": "knight",
+   "cost": 2,
+   "fielded": 4090,
+   "winRate": 0.754
+  },
+  {
+   "id": "archer",
+   "cost": 1,
+   "fielded": 10247,
+   "winRate": 0.752
+  },
+  {
+   "id": "duelist",
+   "cost": 2,
+   "fielded": 4391,
+   "winRate": 0.74
+  },
+  {
+   "id": "pup",
+   "cost": 1,
+   "fielded": 8107,
+   "winRate": 0.727
+  },
+  {
+   "id": "boar",
+   "cost": 2,
+   "fielded": 4960,
+   "winRate": 0.725
+  },
+  {
+   "id": "marksman",
+   "cost": 4,
+   "fielded": 1721,
+   "winRate": 0.719
+  },
+  {
+   "id": "witch",
+   "cost": 2,
+   "fielded": 4606,
+   "winRate": 0.713
+  },
+  {
+   "id": "sorcerer",
+   "cost": 3,
+   "fielded": 3104,
+   "winRate": 0.71
+  },
+  {
+   "id": "hunter",
+   "cost": 3,
+   "fielded": 3031,
+   "winRate": 0.689
+  },
+  {
+   "id": "cleric",
+   "cost": 3,
+   "fielded": 2747,
+   "winRate": 0.684
+  },
+  {
+   "id": "dragon",
+   "cost": 5,
+   "fielded": 709,
+   "winRate": 0.654
+  },
+  {
+   "id": "queen",
+   "cost": 5,
+   "fielded": 670,
+   "winRate": 0.621
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pocket-coliseum",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test sim/battle.test.js sim/crowd.test.js",
+    "balance": "node sim/harness.js --games 2000"
+  }
+}
